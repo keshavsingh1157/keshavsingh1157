@@ -1,222 +1,142 @@
-<!-- =============== HERO SECTION =============== -->
+# 👋 Hi, I'm Keshav Kumar!
 
-<div align="center">
+### Electronics & Communication Engineering | Full Stack Developer | IoT & Embedded Systems Enthusiast
 
-<img src="https://drive.google.com/uc?export=view&id=17fXswwm5ZrLmkgOS_XBqIidC_4KcrYyZ" width="160" height="160" style="border-radius:50%;" alt="Keshav Kumar"/>
+I'm an Electronics and Communication Engineering student at **Chandigarh University (2022–2026)**, passionate about building innovative, technology-driven solutions.
 
-# KESHAV KUMAR
-
-### `Web Developer` • `ECE Engineer` • `Tech Explorer`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences.;Connecting+Hardware+with+Software.;Exploring+AI+%26+Emerging+Technologies.;Turning+Ideas+Into+Reality." alt="Typing SVG"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-0d1117?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Keshavsingh1157@gmail.com)
-
-</div>
+I enjoy working with **Embedded Systems, Internet of Things (IoT), Full Stack Development, Artificial Intelligence, and Deep Learning**. I love exploring new technologies and turning ideas into practical real-world applications.
 
 ---
 
-<!-- =============== ABOUT ME =============== -->
+## 🚀 About Me
 
-## 👨‍💻 About Me
-
-```javascript
-const keshav = {
-    name: "Keshav Kumar",
-    role: ["Web Developer", "ECE Engineer"],
-    education: "Electronics & Communication Engineering",
-    university: "Chandigarh University",
-    interests: [
-        "Full Stack Development",
-        "Internet of Things",
-        "Embedded Systems",
-        "Artificial Intelligence",
-        "Electronics & PCB Design"
-    ],
-    currentlyExploring: [
-        "Modern Web Technologies",
-        "AI & Deep Learning",
-        "Smart IoT Solutions"
-    ],
-    philosophy: "Learn continuously. Build fearlessly."
-};
-```
-
-I'm passionate about creating technology that connects the digital and physical worlds.
-
-My interests span from designing responsive web applications to developing intelligent IoT and embedded systems.
-
-I enjoy solving problems, experimenting with new technologies and transforming creative ideas into practical solutions.
+- 🎓 Pursuing B.E. in Electronics and Communication Engineering.
+- 💻 Interested in Full Stack Web Development and Software Engineering.
+- 🤖 Exploring Artificial Intelligence and Deep Learning.
+- 🔌 Passionate about IoT, Embedded Systems, and Robotics.
+- 🌱 Always learning and exploring emerging technologies.
+- 📍 Based in Begusarai, Bihar, India.
+- 🌐 Languages: Hindi, English, and Maithili.
 
 ---
 
-## ⚡ Technical Arsenal
+## 💻 Technical Skills
 
-<div align="center">
+### Programming Languages
+- Python
+- Java
+- C
+- C++
 
-### 🌐 Frontend Development
+### Web Development
+- HTML5, CSS3, JavaScript
+- React.js
+- Bootstrap
+- Node.js
+- Express.js
+- REST APIs
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
+### Electronics & Embedded Systems
+- Arduino Programming
+- Raspberry Pi
+- IoT & Embedded Systems
+- PCB Design & Layout
+- Circuit Design & Analysis
+- Sensors & Actuators Integration
+- VLSI
+- MATLAB
+- Keil µVision
 
-### ⚙️ Backend & Programming
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c,cpp,mysql&theme=dark" />
-
-### 🔌 Electronics & Embedded Systems
-
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,matlab&theme=dark" />
-
-### 🛠️ Tools & Design
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,blender,figma&theme=dark" />
-
-</div>
-
-**Additional expertise & interests**
-
-- PCB Design: KiCad, Altium Designer
-- Circuit Simulation: Proteus
-- Embedded Programming: Arduino IDE, Keil µVision
-- Hardware: Sensors, Actuators, Raspberry Pi
-- Engineering: VLSI, Circuit Analysis
+### Tools & Technologies
+- Git & GitHub
+- MySQL
+- AWS
+- KiCad
+- Altium Designer
+- Proteus
+- Arduino IDE
+- VS Code
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+### 1. 🌦️ IoT-Based Smart Weather Monitoring System
+**Year:** 2023
 
-### Projects Where Hardware Meets Intelligence
+- Developed an IoT-based system to monitor environmental conditions.
+- Collected real-time temperature and humidity data.
+- Displayed weather information through a mobile application.
 
-</div>
+### 2. 👨‍👧 Face Recognition System for Lost Children
+**Year:** December 2025
 
-<table>
-<tr>
-<td width="50%">
+- Developed a deep learning-based face recognition system.
+- Designed to identify missing children using images and video feeds.
 
-### 🌦️ Smart Weather Monitoring
+### 3. 🔐 Navigation Security System
+**Year:** 2025
 
-**IoT | Mobile Application | Sensors**
+- Built a Raspberry Pi-based security system.
+- Integrated sensors for motion detection.
+- Implemented safety alerts for improved security.
 
-- Real-time temperature monitoring.
-- Humidity measurement.
-- Mobile application integration.
+### 4. 🧠 Deep Learning-Based Intrusion Detection System (IoT WSN)
+**Year:** 2026
 
-</td>
-<td width="50%">
-
-### 🤖 Lost Children Recognition
-
-**AI | Deep Learning | Computer Vision**
-
-- Image-based face recognition.
-- Video feed analysis.
-- Missing children identification concept.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🔐 Navigation Security System
-
-**Raspberry Pi | IoT | Sensors**
-
-- Motion detection.
-- Sensor integration.
-- Safety alert system.
-
-</td>
-<td width="50%">
-
-### 🧠 Intelligent Intrusion Detection
-
-**Deep Learning | IoT | WSN**
-
-- Wireless Sensor Network security.
-- DoS attack detection.
-- Deep learning-based analysis.
-
-</td>
-</tr>
-</table>
+- Designed an intrusion detection system for Wireless Sensor Networks.
+- Focused on detecting Denial-of-Service (DoS) attacks.
+- Applied deep learning techniques to network security.
 
 ---
 
-## 📊 GitHub Performance
+## 📜 Certifications
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
+- Full Stack Web Development
+- Cybersecurity Fundamentals
+- Ethical Hacking Essentials
+- 5G Network Fundamentals
+- Python Programming
+- Microsoft Office Fundamentals
+- Self-Driving Cars
+- Renewable Energy
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Achievements
 
-- 🥉 3rd Rank — Mathematics Olympiad (2015)
-- 🥉 3rd Rank — Science Olympiad (2016)
-- 🎓 Full Stack Web Development
-- 🔐 Cybersecurity Fundamentals
-- 🛡️ Ethical Hacking Essentials
-- 📡 5G Network Fundamentals
-- 🐍 Python Programming
-- 🚗 Self-Driving Cars
-- ♻️ Renewable Energy
+- 🥉 3rd Rank – Mathematics Olympiad (2015).
+- 🥉 3rd Rank – Science Olympiad (2016).
+- 🎨 Participated in Poster Making Competition at Chandigarh University (2023).
 
 ---
 
-## 🎯 My Developer Mindset
+## 🤝 Soft Skills
 
-<div align="center">
-
-| Principle | My Approach |
-|:---|:---|
-| 💡 Innovation | Think beyond conventional solutions |
-| 🧠 Learning | Improve every single day |
-| ⚙️ Engineering | Build things that solve real problems |
-| 🚀 Development | Turn ideas into working products |
-| 🤝 Collaboration | Learn, share and grow together |
-
-</div>
+- Problem Solving
+- Team Leadership
+- Communication
+- Team Collaboration
+- Time Management
+- Emotional Intelligence
+- Positive Attitude
 
 ---
 
-## 🤝 Let's Connect
+## 📫 Connect With Me
 
-<div align="center">
+- 📧 **Email:** [Keshavsingh1157@gmail.com](mailto:Keshavsingh1157@gmail.com)
+- 💼 **LinkedIn:** [Add Your LinkedIn Profile URL](https://www.linkedin.com/)
+- 🐙 **GitHub:** [Explore My Repositories](https://github.com/)
 
-I'm always interested in technology, collaboration, innovative projects and new opportunities.
+---
 
-<a href="mailto:Keshavsingh1157@gmail.com">
-<img src="https://img.shields.io/badge/Email-Let's_Talk-red?style=for-the-badge&logo=gmail"/>
-</a>
+## 💡 My Interests
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-</a>
+`Artificial Intelligence` `Machine Learning` `Deep Learning` `IoT` `Embedded Systems` `Full Stack Development` `Cybersecurity` `Electronics` `Robotics`
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
+---
 
-<br/><br/>
+### ⭐ "Learning, Building, and Innovating — One Project at a Time!"
 
-### 💙 DREAM BIG. BUILD BIGGER.
-
-**Code • Create • Innovate • Repeat**
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=00d9ff&style=flat-square" />
-
-</div>
+Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me. 😊
