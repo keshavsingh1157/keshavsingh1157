@@ -1,134 +1,222 @@
+<!-- =============== HERO SECTION =============== -->
+
 <div align="center">
 
-# 👋 Hey, I'm Keshav Kumar
+<img src="https://drive.google.com/uc?export=view&id=17fXswwm5ZrLmkgOS_XBqIidC_4KcrYyZ" width="160" height="160" style="border-radius:50%;" alt="Keshav Kumar"/>
 
-### 💻 Web Developer | ⚡ ECE Engineer | 🤖 IoT & AI Enthusiast
+# KESHAV KUMAR
 
-**I turn ideas into reality through code, circuits, and creativity.**
+### `Web Developer` • `ECE Engineer` • `Tech Explorer`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences;Exploring+IoT+%26+Embedded+Systems;Learning+AI+%26+Deep+Learning;Engineering+Tomorrow%2C+Today." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences.;Connecting+Hardware+with+Software.;Exploring+AI+%26+Emerging+Technologies.;Turning+Ideas+Into+Reality." alt="Typing SVG"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-0d1117?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Keshavsingh1157@gmail.com)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+<!-- =============== ABOUT ME =============== -->
 
-I'm an Electronics and Communication Engineering student at Chandigarh University (2022–2026), passionate about combining software engineering with electronics to create meaningful real-world solutions.
+## 👨‍💻 About Me
 
-- 🌐 Developing modern and responsive web applications.
-- ⚡ Exploring Electronics, Embedded Systems and PCB Design.
-- 🤖 Interested in Artificial Intelligence and Deep Learning.
-- 📡 Building IoT-based smart systems.
-- 🧠 Constantly learning, experimenting and improving.
-- 📸 Photography enthusiast and creative thinker.
+```javascript
+const keshav = {
+    name: "Keshav Kumar",
+    role: ["Web Developer", "ECE Engineer"],
+    education: "Electronics & Communication Engineering",
+    university: "Chandigarh University",
+    interests: [
+        "Full Stack Development",
+        "Internet of Things",
+        "Embedded Systems",
+        "Artificial Intelligence",
+        "Electronics & PCB Design"
+    ],
+    currentlyExploring: [
+        "Modern Web Technologies",
+        "AI & Deep Learning",
+        "Smart IoT Solutions"
+    ],
+    philosophy: "Learn continuously. Build fearlessly."
+};
+```
 
-> "Great things are built when creativity meets engineering."
+I'm passionate about creating technology that connects the digital and physical worlds.
+
+My interests span from designing responsive web applications to developing intelligent IoT and embedded systems.
+
+I enjoy solving problems, experimenting with new technologies and transforming creative ideas into practical solutions.
 
 ---
 
-## ⚙️ My Tech Universe
+## ⚡ Technical Arsenal
 
-### 🌐 Web Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,nodejs,express" />
-</p>
+<div align="center">
 
-### 💻 Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
-</p>
+### 🌐 Frontend Development
 
-### ⚡ Electronics & Embedded Systems
-- Arduino & Raspberry Pi
-- IoT & Sensor Integration
-- PCB Design & Layout
-- Circuit Design & Analysis
-- VLSI & MATLAB
-- KiCad, Altium Designer & Proteus
-- Keil µVision
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
 
-### 🛠️ Tools & Technologies
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,aws,blender" />
-</p>
+### ⚙️ Backend & Programming
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,java,c,cpp,mysql&theme=dark" />
+
+### 🔌 Electronics & Embedded Systems
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,matlab&theme=dark" />
+
+### 🛠️ Tools & Design
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,blender,figma&theme=dark" />
+
+</div>
+
+**Additional expertise & interests**
+
+- PCB Design: KiCad, Altium Designer
+- Circuit Simulation: Proteus
+- Embedded Programming: Arduino IDE, Keil µVision
+- Hardware: Sensors, Actuators, Raspberry Pi
+- Engineering: VLSI, Circuit Analysis
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Domain |
-|---|---|---|
-| 🌦️ Smart Weather Monitoring | Real-time temperature and humidity monitoring with mobile app integration. | IoT |
-| 🧑‍🦱 Lost Children Face Recognition | Deep learning-based identification using images and video feeds. | AI / Deep Learning |
-| 🛡️ Navigation Security System | Raspberry Pi-based security system using motion detection sensors. | Embedded Systems |
-| 🔐 Intrusion Detection System | Deep learning-based DoS attack detection in wireless sensor networks. | AI / Cybersecurity |
+<div align="center">
+
+### Projects Where Hardware Meets Intelligence
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌦️ Smart Weather Monitoring
+
+**IoT | Mobile Application | Sensors**
+
+- Real-time temperature monitoring.
+- Humidity measurement.
+- Mobile application integration.
+
+</td>
+<td width="50%">
+
+### 🤖 Lost Children Recognition
+
+**AI | Deep Learning | Computer Vision**
+
+- Image-based face recognition.
+- Video feed analysis.
+- Missing children identification concept.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🔐 Navigation Security System
+
+**Raspberry Pi | IoT | Sensors**
+
+- Motion detection.
+- Sensor integration.
+- Safety alert system.
+
+</td>
+<td width="50%">
+
+### 🧠 Intelligent Intrusion Detection
+
+**Deep Learning | IoT | WSN**
+
+- Wireless Sensor Network security.
+- DoS attack detection.
+- Deep learning-based analysis.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎓 Education
-
-**Bachelor of Engineering – Electronics & Communication Engineering**
-
-🏛️ Chandigarh University  
-📅 2022 – 2026  
-📊 CGPA: 7.3
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥉 3rd Rank – Mathematics Olympiad (2015).
-- 🥉 3rd Rank – Science Olympiad (2016).
-- 🎨 Poster Making Competition – Chandigarh University (2023).
-- 📜 Full Stack Web Development.
-- 🔐 Cybersecurity Fundamentals.
-- 🛡️ Ethical Hacking Essentials.
-- 📡 5G Network Fundamentals.
-- 🐍 Python Programming.
-
----
-
-## 📊 GitHub Analytics
+## 📊 GitHub Performance
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
 
-<img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
 
 ---
 
-## 🌱 Currently Exploring
+## 🏆 Achievements & Certifications
 
-- Advanced Full Stack Development
-- Artificial Intelligence & Deep Learning
-- IoT and Smart Embedded Systems
-- Scalable Software Architecture
-- Open Source Contributions
+- 🥉 3rd Rank — Mathematics Olympiad (2015)
+- 🥉 3rd Rank — Science Olympiad (2016)
+- 🎓 Full Stack Web Development
+- 🔐 Cybersecurity Fundamentals
+- 🛡️ Ethical Hacking Essentials
+- 📡 5G Network Fundamentals
+- 🐍 Python Programming
+- 🚗 Self-Driving Cars
+- ♻️ Renewable Energy
 
 ---
 
-## 🤝 Let's Connect!
-
-I'm always excited to connect with developers, engineers, innovators and people who love building things.
+## 🎯 My Developer Mindset
 
 <div align="center">
 
-### 💡 Think. Build. Experiment. Repeat.
+| Principle | My Approach |
+|:---|:---|
+| 💡 Innovation | Think beyond conventional solutions |
+| 🧠 Learning | Improve every single day |
+| ⚙️ Engineering | Build things that solve real problems |
+| 🚀 Development | Turn ideas into working products |
+| 🤝 Collaboration | Learn, share and grow together |
 
-**"Dream Big. Engineer Bigger."** 🚀
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=100&section=footer" />
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in technology, collaboration, innovative projects and new opportunities.
+
+<a href="mailto:Keshavsingh1157@gmail.com">
+<img src="https://img.shields.io/badge/Email-Let's_Talk-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br/><br/>
+
+### 💙 DREAM BIG. BUILD BIGGER.
+
+**Code • Create • Innovate • Repeat**
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=00d9ff&style=flat-square" />
 
 </div>
